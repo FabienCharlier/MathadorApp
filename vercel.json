@@ -17,30 +17,10 @@
       }
     }
   ],
-  "routes": [
+  "redirects": [
     {
-      "src": "/(.*)",
-      "headers": {
-        "Location": "https://mathador-app.vercel.app/$1"
-      },
-      "status": 301,
-      "has": [
-        {
-          "type": "host",
-          "value": "www.mathador-app.vercel.app"
-        }
-      ]
-    },
-    {
-      "src": "/static/(.*)",
-      "dest": "/static/$1",
-      "headers": {
-        "Cache-Control": "max-age=31536000"
-      }
-    },
-    {
-      "src": "/(.*)",
-      "dest": "djangoCalculusApp/wsgi.py"
+      "source": "/(.*)",
+      "destination": "https://mathador.monnainter.net"
     }
   ]
 }
